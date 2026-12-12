@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Area calculator</title>
+</head>
+<body>
+   <h1>Area calculator</h1>
+   <script>
+    var choice=prompt("\n1 Rectangle \n2 Triangle \n3 Parallelogram \n4 Circle \n Enter your choice")
+    if (choice=="1"){
+        var l=prompt("Enter the length of the rectangle ")
+        var b=prompt("Enter the breadth of the rectangle. ")
+        var area=Number(l)*Number(b)
+        alert("The area of the rectangle is " + area)
+    }
+    else if (choice=="2"){
+        var h=prompt("Enter the height of the Triangle ")
+        var b=prompt("Enter the base of the Triangle  ")
+        
+        var area=(Number(h)*Number(b))/2
+        alert("The area of the Triangle  is " + area)
+    }
+    else if (choice=="3"){
+        var h=prompt("Enter the height of the Parallelogram  ")
+        var b=prompt("Enter the base of the Parallelogram   ")
+        
+        var area=(Number(h)*Number(b))
+        alert("The area of the parallelogram   is " + area)
+    }
+
+    else if (choice=="4"){
+        var r=prompt("Enter the Radius  of the Circle.   ")
+       const pi=22/7 
+        
+        var area=pi*r*r
+        alert("The area of the Circle.   is " + area)
+    }
+    else{
+        alert("Invalid input")
+    }
+
+   </script>
+</body>
+</html>
